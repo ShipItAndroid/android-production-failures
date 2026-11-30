@@ -1,0 +1,45 @@
+name: Send us a production failure
+description: Something broke in a real Android app, and tutorials don't cover it.
+title: "[Failure] "
+labels: ["failure-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sending this. Please share only what you are allowed to share: no employer code, internal names, logs with user data, or secrets. A minimal repro or a description is enough.
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What did you see?
+      description: The crash, error message, wrong result, or slowdown, as users or your monitoring saw it.
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: What triggered it?
+      description: A targetSdk bump, an AGP or library update, a specific device or OS version, a release-only build, and so on.
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: Root cause and fix, if you found them
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "Android 16, targetSdk 36, AGP 9.1, Kotlin 2.3"
+  - type: input
+    id: repro
+    attributes:
+      label: Public repro or link (optional)
+  - type: dropdown
+    id: credit
+    attributes:
+      label: If this becomes a video, can we credit you?
+      options:
+        - "Yes, by my GitHub handle"
+        - "No, keep it anonymous"
+    validations:
+      required: true
