@@ -28,6 +28,7 @@ Hit something in production that tutorials skip? [Send it in](https://github.com
 
 | Symptom | Video | Repro |
 | --- | --- | --- |
+| Process death (Home, then `am kill`): the form comes back empty, quantity and step reset, while rotation keeps everything (state held only in the ViewModel) | [ViewModel Dies in Process Death. Saved State Doesn't](https://youtu.be/vhg_mDpeMYE) | [shipit-process-death-saved-state](https://github.com/ShipItAndroid/shipit-process-death-saved-state) |
 | Offline sync: offline adds vanish, stale copies overwrite newer edits, retries create duplicates | [Last Write Wins Drops Older Edits: Offline-First Interview](https://youtu.be/WQBzz5pjlmc) | [shipit-offline-first-sync-interview](https://github.com/ShipItAndroid/shipit-offline-first-sync-interview) |
 
 ## KMP and native code
