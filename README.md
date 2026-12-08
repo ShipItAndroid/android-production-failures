@@ -37,6 +37,12 @@ Hit something in production that tutorials skip? [Send it in](https://github.com
 | --- | --- | --- |
 | ANR trace shows the main thread in `nativePollOnce` or waiting on a lock; the real culprit is another thread holding that lock (follow `held by thread N`) | [nativePollOnce Usually Means the ANR Culprit Is Elsewhere](https://youtu.be/U-ULDZd8x2A) | [shipit-anr-trace-anatomy](https://github.com/ShipItAndroid/shipit-anr-trace-anatomy) |
 
+## Work that outlives the screen
+
+| Symptom | Video | Repro |
+| --- | --- | --- |
+| User presses Back, the ViewModel is cleared and viewModelScope cancelled, but the download keeps logging chunks: a blocking read, a GlobalScope launch or a NonCancellable block ignores cancellation | [viewModelScope Is Cancelled. Your Blocking Read Isn't.](https://youtu.be/y1PthvU3Inw) | [shipit-coroutine-cancellation-leak](https://github.com/ShipItAndroid/shipit-coroutine-cancellation-leak) |
+
 ## KMP and native code
 
 | Symptom | Video | Repro |
