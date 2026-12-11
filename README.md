@@ -43,6 +43,12 @@ Hit something in production that tutorials skip? [Send it in](https://github.com
 | --- | --- | --- |
 | User presses Back, the ViewModel is cleared and viewModelScope cancelled, but the download keeps logging chunks: a blocking read, a GlobalScope launch or a NonCancellable block ignores cancellation | [viewModelScope Is Cancelled. Your Blocking Read Isn't.](https://youtu.be/y1PthvU3Inw) | [shipit-coroutine-cancellation-leak](https://github.com/ShipItAndroid/shipit-coroutine-cancellation-leak) |
 
+## Accessibility gaps
+
+| Symptom | Video | Repro |
+| --- | --- | --- |
+| An agent's `android input tap text=Checkout` exits 0 but taps the screen title: the icon-only Checkout button has no text or contentDescription, so neither the Android CLI nor TalkBack can find it | [Android CLI Tapped the Title, Not Your Checkout Button](https://youtu.be/5GZh-FOmPgU) | [shipit-android-cli](https://github.com/ShipItAndroid/shipit-android-cli) |
+
 ## KMP and native code
 
 | Symptom | Video | Repro |
