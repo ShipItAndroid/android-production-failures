@@ -30,6 +30,7 @@ Hit something in production that tutorials skip? [Send it in](https://github.com
 | --- | --- | --- |
 | Process death (Home, then `am kill`): the form comes back empty, quantity and step reset, while rotation keeps everything (state held only in the ViewModel) | [ViewModel Dies in Process Death. Saved State Doesn't](https://youtu.be/BX1-UqI7vJQ) | [shipit-process-death-saved-state](https://github.com/ShipItAndroid/shipit-process-death-saved-state) |
 | Offline sync: offline adds vanish, stale copies overwrite newer edits, retries create duplicates | [Last Write Wins Drops Older Edits: Offline-First Interview](https://youtu.be/WQBzz5pjlmc) | [shipit-offline-first-sync-interview](https://github.com/ShipItAndroid/shipit-offline-first-sync-interview) |
+| App opens normally after an update but the saved data is gone, with no crash and no dialog: `fallbackToDestructiveMigration` dropped and recreated the tables because the Room migration was missing | [fallbackToDestructiveMigration Deletes Your Users' Data](https://youtu.be/RH1Af0QBhW4) | [shipit-room-destructive-migration](https://github.com/ShipItAndroid/shipit-room-destructive-migration) |
 
 ## Jank and ANRs
 
