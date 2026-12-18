@@ -50,6 +50,12 @@ Hit something in production that tutorials skip? [Send it in](https://github.com
 | --- | --- | --- |
 | An agent's `android input tap text=Checkout` exits 0 but taps the screen title: the icon-only Checkout button has no text or contentDescription, so neither the Android CLI nor TalkBack can find it | [Android CLI Tapped the Title, Not Your Checkout Button](https://youtu.be/5GZh-FOmPgU) | [shipit-android-cli](https://github.com/ShipItAndroid/shipit-android-cli) |
 
+## Breaks after a library upgrade
+
+| Symptom | Video | Repro |
+| --- | --- | --- |
+| After moving to Compose BOM 2026.11.01 (Compose 1.13), the keyboard opens and the focused field stays hidden, with no crash and no log error: `Modifier.onFocusedBoundsChanged` still compiles but no longer does anything. The build also fails until compileSdk is 37.1. | [onFocusedBoundsChanged Now Does Nothing in Compose 1.13](https://youtu.be/V4KhmYtAFes) | [shipit-compose-bom-2026-11](https://github.com/ShipItAndroid/shipit-compose-bom-2026-11) |
+
 ## KMP and native code
 
 | Symptom | Video | Repro |
